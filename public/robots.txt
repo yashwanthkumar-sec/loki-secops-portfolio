@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yashwanthkumar-sec.github.io/loki-secops-portfolio/sitemap.xml

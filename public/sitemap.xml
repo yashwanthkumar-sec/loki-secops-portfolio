@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://yashwanthkumar-sec.github.io/loki-secops-portfolio/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://yashwanthkumar-sec.github.io/loki-secops-portfolio/assets/yashwanth-enhanced.png</image:loc>
+      <image:title>Yashwanth Kumar S — Tier-1 SOC Analyst, VAPT &amp; Junior Penetration Tester</image:title>
+      <image:caption>Portrait of Yashwanth Kumar S (LOKI // Imloki369), Cybersecurity undergraduate at CIT North Campus Bengaluru and Founder of DefendX Club.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://yashwanthkumar-sec.github.io/loki-secops-portfolio/assets/og-card.png</image:loc>
+      <image:title>LOKI SECOPS — Yashwanth Kumar S Portfolio Card</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yashwanthkumar-sec.github.io/loki-secops-portfolio/assets/loki-logo.png</image:loc>
+      <image:title>LOKI SECOPS Brand Logo</image:title>
+    </image:image>
+  </url>
+</urlset>

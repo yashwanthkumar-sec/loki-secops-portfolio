@@ -110,7 +110,7 @@ export function AboutSkillsDark() {
             <div className="relative w-full max-w-[380px] overflow-hidden bg-[#0B0B0C]">
               <img
                 src="./assets/yashwanth-enhanced.png"
-                alt="Yashwanth Kumar S grayscale portrait"
+                alt="Yashwanth Kumar S — Tier-1 SOC Analyst, VAPT & Junior Penetration Tester, Bengaluru"
                 className="aspect-[4/5] w-full object-cover object-top grayscale contrast-[1.15] brightness-95"
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B0B0C] via-transparent to-[#0B0B0C]/40" />

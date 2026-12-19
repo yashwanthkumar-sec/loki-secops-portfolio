@@ -81,7 +81,7 @@ export function PhilosophyInterlude({ onNavigate }: PhilosophyInterludeProps) {
           <div className="h-32 w-32 shrink-0 overflow-hidden bg-[#0B0B0C] sm:h-36 sm:w-36 lg:h-48 lg:w-48">
             <img
               src="./assets/yashwanth-enhanced.png"
-              alt="Yashwanth Kumar S monochrome portrait"
+              alt="Yashwanth Kumar S (LOKI) — Cybersecurity Analyst & DefendX Founder"
               className="h-full w-full object-cover object-top grayscale contrast-[1.18] transition-all duration-500 hover:grayscale-0"
             />
           </div>

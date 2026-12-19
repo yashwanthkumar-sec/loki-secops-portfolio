@@ -229,7 +229,7 @@ export function MonoContactFooter({
                   <a
                     href={OPERATOR.linkedin}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="me noreferrer"
                     className="inline-flex items-center gap-1.5 font-display text-2xl uppercase tracking-wide text-neutral-300 transition hover:text-[#E61E32]"
                   >
                     LINKEDIN <ArrowUpRight className="h-5 w-5" />
@@ -239,10 +239,20 @@ export function MonoContactFooter({
                   <a
                     href={OPERATOR.tryhackme}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="me noreferrer"
                     className="inline-flex items-center gap-1.5 font-display text-2xl uppercase tracking-wide text-neutral-300 transition hover:text-[#E61E32]"
                   >
                     TRYHACKME <ArrowUpRight className="h-5 w-5" />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://github.com/yashwanthkumar-sec"
+                    target="_blank"
+                    rel="me noreferrer"
+                    className="inline-flex items-center gap-1.5 font-display text-2xl uppercase tracking-wide text-neutral-300 transition hover:text-[#E61E32]"
+                  >
+                    GITHUB <ArrowUpRight className="h-5 w-5" />
                   </a>
                 </li>
                 <li>
