@@ -274,6 +274,17 @@ export const CAPABILITIES: CapabilityItem[] = [
       'Active Jeopardy-style CTF player on TryHackMe and InCTF sharpening speed across recon, enumeration, web, and packet analysis.',
     ],
   },
+  {
+    num: '06.',
+    title: 'CERTIFICATIONS & CREDENTIALS',
+    tools: ['TryHackMe', 'DefendX', 'IntentShield', 'VTU'],
+    paragraphs: [
+      'TryHackMe Course Completion – Hands-on VAPT, SOC analysis, and network security labs',
+      'DefendX Technical & Cybersecurity Club Founder – Nov 2025 – Present, CIT North Campus',
+      'IntentShield Hackathon Participation – Web3 & cybersecurity backend development',
+      'B.E. Cyber Security (Expected 2028) – VTU, Visvesvaraya Technological University',
+    ],
+  },
 ];
 
 export const METHODOLOGY_STEPS = [
