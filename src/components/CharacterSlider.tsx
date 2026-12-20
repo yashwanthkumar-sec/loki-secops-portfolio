@@ -80,8 +80,8 @@ export function CharacterSlider({ onNavigate }: CharacterSliderProps) {
                 {current.codename}
               </h1>
 
-              <span className="font-serif text-[clamp(1.25rem,2.6vw,2.35rem)] italic tracking-wide text-[#E61E32]">
-                Aka
+              <span className="font-mono text-[clamp(1.75rem,3.6vw,3.4rem)] font-bold tracking-tight text-[#E61E32]">
+                //
               </span>
 
               <span className="font-display text-[clamp(3.1rem,9.2vw,8.6rem)] font-bold uppercase leading-[0.84] tracking-[-0.025em] text-[#EAE7DF]">
@@ -126,7 +126,7 @@ export function CharacterSlider({ onNavigate }: CharacterSliderProps) {
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0 }}
                     transition={{ duration: 0.4 }}
-                    className="h-full w-full object-cover grayscale contrast-125"
+                    className="h-full w-full object-cover contrast-110"
                   />
                 </AnimatePresence>
               </div>
@@ -226,7 +226,7 @@ export function CharacterSlider({ onNavigate }: CharacterSliderProps) {
               <button
                 type="button"
                 onClick={() => paginate(1)}
-                aria-label={`Next dossier: ${nextItem.codename} aka ${nextItem.alias}`}
+                aria-label={`Next dossier: ${nextItem.codename} // ${nextItem.alias}`}
                 className="group flex w-full items-center justify-between gap-3 border border-white/18 bg-[#151518]/90 px-3.5 py-2.5 text-left transition-colors hover:border-[#E61E32]"
               >
                 <div className="min-w-0">
@@ -234,7 +234,7 @@ export function CharacterSlider({ onNavigate }: CharacterSliderProps) {
                     NEXT
                   </span>
                   <span className="block truncate font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#EAE7DF] group-hover:text-white">
-                    {nextItem.codename} AKA {nextItem.alias}
+                    {nextItem.codename} // {nextItem.alias}
                   </span>
                 </div>
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center border border-white/20 bg-[#1D1D21] text-[#EAE7DF] transition-colors group-hover:border-[#E61E32] group-hover:bg-[#E61E32] group-hover:text-white">
@@ -246,7 +246,7 @@ export function CharacterSlider({ onNavigate }: CharacterSliderProps) {
               <button
                 type="button"
                 onClick={() => paginate(-1)}
-                aria-label={`Previous dossier: ${prevItem.codename} aka ${prevItem.alias}`}
+                aria-label={`Previous dossier: ${prevItem.codename} // ${prevItem.alias}`}
                 className="group flex w-full items-center justify-between gap-3 border border-white/18 bg-[#151518]/90 px-3.5 py-2.5 text-right transition-colors hover:border-white/50"
               >
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center border border-white/20 bg-[#1D1D21] text-[#EAE7DF] transition-colors group-hover:border-white group-hover:bg-white group-hover:text-[#0B0B0C]">
@@ -257,7 +257,7 @@ export function CharacterSlider({ onNavigate }: CharacterSliderProps) {
                     PREV
                   </span>
                   <span className="block truncate font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#EAE7DF] group-hover:text-white">
-                    {prevItem.codename} AKA {prevItem.alias}
+                    {prevItem.codename} // {prevItem.alias}
                   </span>
                 </div>
               </button>
