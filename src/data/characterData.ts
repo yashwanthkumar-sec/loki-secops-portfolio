@@ -1,93 +1,110 @@
-export interface Character {
+export interface CharacterDossier {
   id: string;
-  name: string;
+  codename: string;
   alias: string;
-  role: string;
-  tagline: string;
-  description: string;
+  leftMetaLabel: string;
+  leftMetaValue: string;
+  rightTraitsLine1: string;
+  rightTraitsLine2: string;
+  quote: string;
   image: string;
-  accent: string;
-  stats: {
-    age: string;
-    location: string;
-    status: string;
-  };
+  imageAlt: string;
+  portraitImage: string;
+  portraitLabel: string;
+  portraitName: string;
+  glowColor: string;
+  targetSection: string;
 }
 
-export const CHARACTERS: Character[] = [
+export const CHARACTER_DOSSIERS: CharacterDossier[] = [
   {
-    id: 'operator',
-    name: 'LOKI',
-    alias: 'YASHWANTH KUMAR S',
-    role: 'THE OPERATOR',
-    tagline: 'TIER-1 SOC ANALYST | VAPT | JUNIOR PENETRATION TESTER',
-    description: 'Cybersecurity undergraduate at CITNC focused on surgical precision in VAPT and SOC analysis. Building the future of digital defense through hands-on lab work across OWASP targets, Wazuh SIEM, and MITRE ATT&CK mappings.',
-    image: './assets/yashwanth_studio_portrait_1797677752592.jpg',
-    accent: '#E61E32',
-    stats: {
-      age: '20',
-      location: 'BENGALURU, INDIA',
-      status: 'OPEN TO INTERNSHIPS',
-    },
+    id: 'loki-operator',
+    codename: 'LOKI',
+    alias: 'YASHWANTH',
+    leftMetaLabel: 'CLEARANCE',
+    leftMetaValue: 'TIER-1 SOC · VAPT',
+    rightTraitsLine1: 'ANALYST, PENTESTER',
+    rightTraitsLine2: 'B.E. CYBER SECURITY ’28',
+    quote:
+      '"Understanding how systems break is the shortest path to defending them. Precision beats noise."',
+    image: './assets/yashwanth-enhanced.png',
+    imageAlt: 'Yashwanth Kumar S (LOKI) — Tier-1 SOC Analyst & VAPT Studio Portrait',
+    portraitImage: './assets/loki-logo.png',
+    portraitLabel: 'OPERATOR HANDLE',
+    portraitName: 'IMLOKI369 · BENGALURU',
+    glowColor: 'rgba(230, 30, 50, 0.24)',
+    targetSection: 'about',
   },
   {
-    id: 'defendx',
-    name: 'DEFENDX',
-    alias: 'TECHNICAL & CYBERSECURITY CLUB',
-    role: 'CLUB FOUNDER & LEAD',
-    tagline: 'PEER-LEARNING // SQUAD COORDINATION // CITNC',
-    description: 'Founding lead of the DefendX Technical & Cybersecurity Club. Driving peer learning, lab onboarding, and CTF squad coordination across the campus since November 2025.',
-    image: './assets/yashwanth_loki_logo_1797678000841.jpg',
-    accent: '#FFFFFF',
-    stats: {
-      age: 'Since Nov 2025',
-      location: 'CITNC, BENGALURU',
-      status: 'ACTIVE',
-    },
-  },
-  {
-    id: 'vapt',
-    name: 'VAPT',
-    alias: 'WEB & NETWORK LAB',
-    role: 'OFFENSIVE SPECIALIST',
-    tagline: 'RECON // ENUM // EXPLOIT // REMEDIATE',
-    description: 'In-depth vulnerability assessment across OWASP targets. Mastering Burp Suite, Nmap, and Metasploit to secure web and network infrastructures.',
+    id: 'vapt-specialist',
+    codename: 'OFFENSIVE',
+    alias: 'WEB VAPT',
+    leftMetaLabel: 'DISCIPLINE',
+    leftMetaValue: 'OWASP TOP 10',
+    rightTraitsLine1: 'BURP SUITE, SQLMAP',
+    rightTraitsLine2: 'JUICE SHOP · DVWA · WEBGOAT',
+    quote:
+      '"Intercept, enumerate, validate—every IDOR, SQLi, and broken access control mapped with CVE/CVSS rigor."',
     image: './assets/lab-vapt-banner.png',
-    accent: '#E61E32',
-    stats: {
-      age: 'ONGOING',
-      location: 'DOCKERIZED LAB ENV',
-      status: 'ACTIVE CASES',
-    },
+    imageAlt: 'Web Application VAPT Labs — OWASP Top 10 Assessment',
+    portraitImage: './assets/yashwanth-enhanced.png',
+    portraitLabel: 'LEAD ASSESSOR',
+    portraitName: 'YASHWANTH KUMAR S',
+    glowColor: 'rgba(230, 30, 50, 0.22)',
+    targetSection: 'works',
   },
   {
-    id: 'soc',
-    name: 'SOC',
-    alias: 'TIER-1 SOC LAB',
-    role: 'DEFENSIVE TRIAGE',
-    tagline: 'ALERT // TRIAGE // DETECT // HARDEN',
-    description: 'Home-lab log monitoring, alert validation, incident scoping, and MITRE ATT&CK tactic mapping. Bridging attacker knowledge with blue-team clarity to detect and contain threats quickly.',
+    id: 'soc-defender',
+    codename: 'DEFENDER',
+    alias: 'SOC TRIAGE',
+    leftMetaLabel: 'TELEMETRY',
+    leftMetaValue: 'WAZUH SIEM',
+    rightTraitsLine1: 'WIRESHARK, MITRE ATT&CK',
+    rightTraitsLine2: 'ALERT & INCIDENT TRIAGE',
+    quote:
+      '"Good SOC work is pattern recognition under pressure—correlating raw pcaps and auth logs in real time."',
     image: './assets/soc-command-bg.png',
-    accent: '#FFFFFF',
-    stats: {
-      age: 'LAB SERIES',
-      location: 'KALI · PARROT · UBUNTU',
-      status: 'MONITORING',
-    },
+    imageAlt: 'Tier-1 SOC Command & Wazuh SIEM Defensive Lab',
+    portraitImage: './assets/yashwanth-enhanced.png',
+    portraitLabel: 'SOC ANALYST',
+    portraitName: 'YASHWANTH KUMAR S',
+    glowColor: 'rgba(234, 231, 223, 0.16)',
+    targetSection: 'expertise',
   },
   {
-    id: 'intentshield',
-    name: 'INTENTSHIELD',
-    alias: 'WEB3 HACKATHON BACKEND',
-    role: 'BACKEND CO-DEVELOPER',
-    tagline: 'WEB3 // CYBERSECURITY // VALIDATION',
-    description: 'Collaborative Web3 and cybersecurity hackathon project focused on protecting user transaction intent from manipulation. Co-engineered backend validation paths with offensive abuse awareness.',
+    id: 'network-recon',
+    codename: 'RECON',
+    alias: 'NET PENTEST',
+    leftMetaLabel: 'RANGE',
+    leftMetaValue: 'METASPLOITABLE 2',
+    rightTraitsLine1: 'NMAP, METASPLOIT',
+    rightTraitsLine2: 'TCP/IP · DNS · PACKET TRACE',
+    quote:
+      '"Quiet surface discovery first. Every open port and legacy daemon verified inside isolated cyber ranges."',
+    image: './assets/mono-gallery-01.png',
+    imageAlt: 'Network Pentesting Labs — Nmap and Metasploit Range',
+    portraitImage: './assets/yashwanth-enhanced.png',
+    portraitLabel: 'OPERATOR',
+    portraitName: 'YASHWANTH KUMAR S',
+    glowColor: 'rgba(230, 30, 50, 0.18)',
+    targetSection: 'works',
+  },
+  {
+    id: 'defendx-founder',
+    codename: 'DEFENDX',
+    alias: 'FOUNDER',
+    leftMetaLabel: 'LEADERSHIP',
+    leftMetaValue: 'CITNC · NOV 2025',
+    rightTraitsLine1: 'CLUB LEAD, CTF CAPTAIN',
+    rightTraitsLine2: 'TRYHACKME · INCTF · INTENTSHIELD',
+    quote:
+      '"Growth compounds faster when the whole squad levels up together—building peer-led labs and CTF teams."',
     image: './assets/mono-hero-art.png',
-    accent: '#E61E32',
-    stats: {
-      age: 'OCT 2025',
-      location: 'HACKATHON BUILD',
-      status: 'COMPLETED',
-    },
+    imageAlt: 'DefendX Technical & Cybersecurity Club Leadership',
+    portraitImage: './assets/yashwanth-enhanced.png',
+    portraitLabel: 'FOUNDER & LEAD',
+    portraitName: 'YASHWANTH KUMAR S',
+    glowColor: 'rgba(234, 231, 223, 0.18)',
+    targetSection: 'terminal',
   },
 ];

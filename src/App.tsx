@@ -140,7 +140,7 @@ export default function App() {
       />
 
       <main>
-        <CharacterSlider />
+        <CharacterSlider onNavigate={handleNavigate} />
 
         <SelectedWorks
           selected={selectedCase}
