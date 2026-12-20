@@ -3,7 +3,7 @@ import Lenis from 'lenis';
 import { motion, useScroll, useSpring } from 'framer-motion';
 import { MonoPreloader } from './components/MonoPreloader';
 import { MonoNav, MONO_NAV } from './components/MonoNav';
-import { MonoHero } from './components/MonoHero';
+import { CharacterSlider } from './components/CharacterSlider';
 import { SelectedWorks } from './components/SelectedWorks';
 import { PhilosophyInterlude } from './components/PhilosophyInterlude';
 import { AboutSkillsDark } from './components/AboutSkillsDark';
@@ -140,7 +140,7 @@ export default function App() {
       />
 
       <main>
-        <MonoHero ready={heroReady} onNavigate={handleNavigate} />
+        <CharacterSlider />
 
         <SelectedWorks
           selected={selectedCase}
