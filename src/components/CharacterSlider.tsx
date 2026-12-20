@@ -141,10 +141,10 @@ export function CharacterSlider({ onNavigate }: CharacterSliderProps) {
             </div>
           </div>
 
-          {/* CENTER STAGE: Overlapping Foreground Visual + Floating Quote/Progress HUD */}
-          <div className="order-1 relative flex flex-col items-center justify-end lg:order-2 lg:col-span-6 lg:-mt-20">
-            {/* Centered Hero Visual (Overlaps the giant display title behind it) */}
-            <div className="relative z-20 flex h-[340px] w-full max-w-[540px] items-center justify-center sm:h-[430px] lg:h-[490px]">
+          {/* CENTER STAGE: Framed Editorial Visual + Floating Quote/Progress HUD */}
+          <div className="order-1 relative flex flex-col items-center justify-end lg:order-2 lg:col-span-6 lg:mt-2">
+            {/* Centered Hero Visual */}
+            <div className="relative z-20 flex h-[310px] w-full max-w-[460px] items-center justify-center sm:h-[370px] lg:h-[415px]">
               <AnimatePresence mode="wait" custom={direction}>
                 <motion.div
                   key={current.id + '-visual'}
