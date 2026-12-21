@@ -143,7 +143,7 @@ export function CharacterSlider({ onNavigate }: CharacterSliderProps) {
 
           {/* CENTER STAGE: Framed Editorial Visual + Floating Quote/Progress HUD */}
           <div className="order-1 relative flex flex-col items-center justify-end lg:order-2 lg:col-span-6 lg:mt-2">
-            {/* Centered Hero Visual */}
+            {/* Centered Hero Visual with enhanced animations */}
             <div className="relative z-20 flex h-[310px] w-full max-w-[460px] items-center justify-center sm:h-[370px] lg:h-[415px]">
               <AnimatePresence mode="wait" custom={direction}>
                 <motion.div
@@ -155,16 +155,29 @@ export function CharacterSlider({ onNavigate }: CharacterSliderProps) {
                   transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                   className="relative h-full w-full overflow-hidden border border-white/15 bg-[#111114] shadow-[0_30px_90px_rgba(0,0,0,0.85)]"
                 >
-                  <img
+                  <motion.img
                     src={current.image}
                     alt={current.imageAlt}
-                    className="h-full w-full object-cover object-top grayscale contrast-[1.16] transition-transform duration-700 hover:scale-[1.03]"
+                    className="h-full w-full object-cover object-top grayscale contrast-[1.16] transition-transform duration-700 ease-in-out hover:scale-[1.03] hover:filter brightness(1.05)"
+                    style={{ transitionProperty: 'transform, filter', transitionDuration: '0.3s' }}
                   />
                   {/* Subtle edge vignette + crimson top hairline */}
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B0B0C] via-transparent to-black/20" />
                   <div className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-[#E61E32]" />
+                  {/* Pulse glow animation on visual */}
+                  <motion.div
+                    className="absolute inset-0 rounded-md blur-[20px] opacity-0 group-hover:opacity-20 transition-opacity duration-500"
+                    style={{ background: `radial-gradient(circle at 30% 30%, ${current.glowColor} 0%, transparent 50%)` }}
+                  />
                 </motion.div>
               </AnimatePresence>
+
+              {/* Floating progress indicator overlay */}
+              <div className="absolute top-3 left-3 flex items-center gap-2">
+                <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#E61E32]">
+                  {pad(index + 1)}/{pad(total)}
+                </span>
+              </div>
             </div>
 
             {/* Bottom-Center Floating Quote + Progress Bar + XX/YY HUD Card */}
@@ -263,18 +276,18 @@ export function CharacterSlider({ onNavigate }: CharacterSliderProps) {
               </button>
             </div>
           </div>
-        </div>
 
-        {/* Bottom Subtle Scroll Cue into Portfolio Archive */}
-        <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-4 font-mono text-[10px] uppercase tracking-[0.2em] text-neutral-500">
-          <span className="hidden sm:inline">USE ← / → KEYS OR CLICK TO CYCLE DOSSIERS</span>
-          <button
-            type="button"
-            onClick={() => onNavigate?.(current.targetSection)}
-            className="ml-auto inline-flex items-center gap-2 text-[#EAE7DF] transition-colors hover:text-[#E61E32]"
-          >
-            EXPLORE ARCHIVE <ArrowDown className="h-3.5 w-3.5" />
-          </button>
+          {/* Bottom Subtle Scroll Cue into Portfolio Archive */}
+          <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-4 font-mono text-[10px] uppercase tracking-[0.2em] text-neutral-500">
+            <span className="hidden sm:inline">USE ← / → KEYS OR CLICK TO CYCLE DOSSIERS</span>
+            <button
+              type="button"
+              onClick={() => onNavigate?.(current.targetSection)}
+              className="ml-auto inline-flex items-center gap-2 text-[#EAE7DF] transition-colors hover:text-[#E61E32]"
+            >
+              EXPLORE ARCHIVE <ArrowDown className="h-3.5 w-3.5" />
+            </button>
+          </div>
         </div>
       </div>
     </section>
